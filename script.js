@@ -60,12 +60,16 @@
     var now = document.getElementById('nowPlaying');
     var tracks = Array.prototype.slice.call(document.querySelectorAll('.track'));
     var current = null;
+    // Leave room under the footer for the player bar, so it never covers the bottom of the page
+    function padForPlayer() { document.body.style.paddingBottom = player.hidden ? '' : player.offsetHeight + 'px'; }
+    window.addEventListener('resize', padForPlayer);
     function playTrack(btn) {
       current = btn;
       tracks.forEach(function (t) { t.classList.toggle('playing', t === btn); });
       audio.src = btn.getAttribute('data-src');
       now.textContent = btn.getAttribute('data-title');
       player.hidden = false;
+      padForPlayer();
       audio.play();
     }
     tracks.forEach(function (b) { b.addEventListener('click', function () { playTrack(b); }); });
@@ -75,7 +79,7 @@
       if (next) playTrack(next);
     });
     document.getElementById('playerClose').addEventListener('click', function () {
-      audio.pause(); player.hidden = true;
+      audio.pause(); player.hidden = true; padForPlayer();
       tracks.forEach(function (t) { t.classList.remove('playing'); });
     });
     var groups = document.querySelectorAll('.session-group');
