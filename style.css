@@ -477,3 +477,6 @@ a[href^="tel:"]{white-space:nowrap}
 
 /* A Family's Legacy: the video runs as wide as the page content */
 .legacy-page .intro-video{max-width:60rem}
+
+/* Gold lines above and below the footer, to match the title bands */
+.site-footer{border-top:5px solid var(--gold);border-bottom:5px solid var(--gold)}
