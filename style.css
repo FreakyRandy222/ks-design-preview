@@ -480,3 +480,37 @@ a[href^="tel:"]{white-space:nowrap}
 
 /* Gold lines above and below the footer, to match the title bands */
 .site-footer{border-top:5px solid var(--gold);border-bottom:5px solid var(--gold)}
+
+/* Very light blue page background (replaces the cream) */
+:root{--cream:#eaf2f9;--cream-dark:#d6e4f1}
+
+/* Healing page: a rotating picture to the right of the opening copy */
+.healing-intro{display:flow-root}
+.healing-intro .healing-pic{margin:.2rem 0 1rem 3rem}
+.healing-pic img{display:block;position:relative;z-index:1;width:240px;max-width:100%;height:auto}
+@media (max-width:860px){
+  .healing-intro .healing-pic{float:none;margin:0 auto 1.5rem;width:fit-content;max-width:100%}
+  .healing-pic img{width:195px}
+}
+
+/* Healing page: keep the picture's right edge in line with the boxes below it */
+.healing-intro{max-width:60rem}
+
+/* Recent News feature picture: show the caption text at the bottom, stop above the thin white line along its bottom edge */
+.news-feature img{aspect-ratio:10/7;object-position:center 67%}
+.news-feature img{width:100%}
+.news-grid{grid-template-columns:.72fr 1.28fr}
+
+/* Recent News on phones: same look as the News page (picture, title, text, Read More, line between stories) */
+.phone-only{display:none}
+@media (max-width:860px){
+  .news-grid{grid-template-columns:1fr;gap:0}
+  .news-feature{padding-bottom:2rem}
+  .news-feature img{width:min(260px,100%);aspect-ratio:auto;object-fit:initial}
+  .phone-only{display:block}
+  .news-list li{padding:2rem 0 0}
+  .news-list li:last-child{padding-bottom:1rem}
+  .news-thumb-phone{width:min(260px,100%);background:#d8d0bd}
+  .news-thumb-phone img{display:block;width:100%;height:auto}
+  .news .read-more{display:inline-block;margin-top:.6rem}
+}

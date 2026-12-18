@@ -3,6 +3,10 @@
 <head>
 <meta charset="utf-8">
 <meta name="robots" content="noindex, nofollow">
+<link rel="icon" href="media/favicon/favicon.ico" sizes="any">
+<link rel="icon" type="image/png" sizes="32x32" href="media/favicon/favicon-32.png">
+<link rel="icon" type="image/png" sizes="16x16" href="media/favicon/favicon-16.png">
+<link rel="apple-touch-icon" href="media/favicon/apple-touch-icon.png">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Healing – Karrer-Simpson Funeral Home (design preview)</title>
 <link rel="preconnect" href="https://fonts.googleapis.com">
@@ -63,6 +67,7 @@
 
   <section class="wrap healing-page">
     <div class="healing-intro">
+      <span class="gold-frame right healing-pic"><img id="healing-pic" src="media/healing/healing-sidebar33.jpg" width="349" height="480" alt="" ></span>
       <p>We are pleased to offer Grief is Love Lost as a self-directed resource in our bereavement program.</p>
       <p>Grief isn’t curable. But over time and with productive attention to our grief, we learn to manage it, and acquire the strength, vigilance and courage to embrace a goal of hope and happiness.</p>
       <p><strong>There are more than 60 sessions available below. Choose a topic to see the sessions, then press a title to listen.</strong></p>
@@ -263,6 +268,14 @@
   </div>
 </footer>
 
+<script>
+/* A different picture each time the page loads (same pictures as the Grief is Love Lost site) */
+(function(){
+  var base="media/healing/healing-", names=["candle1-2", "shoreline", "sidebar3", "sidebar33", "sidebar5", "sidebar6", "sidebar7","sidebar4"];
+  var img=document.getElementById("healing-pic");
+  if(img){img.src=base+names[Math.floor(Math.random()*names.length)]+".jpg";}
+})();
+</script>
 <script src="script.js"></script>
 </body>
 </html>
