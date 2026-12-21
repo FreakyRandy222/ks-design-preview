@@ -121,7 +121,7 @@ h1,h2,h3{font-family:var(--serif);font-weight:600;line-height:1.1;margin:0}
 
 .grief{background:var(--navy);color:#fff}
 .grief-grid{display:grid;grid-template-columns:1fr 1fr;align-items:stretch}
-.grief-photo{min-height:560px;background:url(media/grieving.jpg) 22% 45%/cover no-repeat}
+.grief-photo{min-height:560px;background:url(media/sad-woman.jpg) 22% 45%/cover no-repeat}
 .grief-copy{padding:clamp(3rem,6vw,5.5rem) clamp(1.5rem,3.5vw,3.5rem);align-self:center;max-width:48rem}
 .grief-copy blockquote{font-size:clamp(1.9rem,3vw,2.6rem);margin-bottom:1.8rem}
 .label{margin:0 0 1.2rem;font-size:1.05rem;font-weight:600;letter-spacing:.14em;text-transform:uppercase;color:var(--gold-light)}
